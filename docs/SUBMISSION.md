@@ -27,7 +27,7 @@ Arc, Circle Wallets, Circle Nanopayments, USDC, x402, ERC-8004, Gemini 2.5/3 Fla
 [fill in Vercel/Render URL after H16]
 
 ## Public GitHub Repository
-[fill in GitHub URL at H20]
+https://github.com/QuantumByte-01/agentic-economy-on-arc
 
 ## Demo Video
 [fill in YouTube/Loom URL at H18]
