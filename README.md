@@ -4,11 +4,9 @@
 
 ArcResearch is a multi-agent research pipeline: **eleven Gemini “worker” agents** (Scout ×3, Analysis ×6, Synthesis ×2) plus **one Editorial** agent (Gemini Pro) that pays each worker a **different USDC amount** (full / half / zero) and updates **ERC-8004** reputation — designed for **Circle Nanopayments** and **Arc** testnet, with an **x402** paywall on `POST /run`.
 
-**Recording a demo video?** Use the exact narration and click list in [VIDEO_RECORDING_README.md](VIDEO_RECORDING_README.md).
-
 ---
 
-## Hackathon requirements (see `hackathoninfo.md`)
+## Hackathon requirements
 
 | Requirement | How this repo satisfies it |
 |-------------|----------------------------|
@@ -115,7 +113,6 @@ docs/
   SUBMISSION.md
   DEMO_SCRIPT.md
 
-hackathoninfo.md          Official lablab / Arc / Circle copy (local reference)
 .env.example
 LICENSE                   MIT
 ```
