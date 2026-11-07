@@ -6,28 +6,28 @@ ArcResearch is a multi-agent research pipeline: **eleven Gemini “worker” age
 
 ---
 
-## Hackathon requirements
+## How it maps to the hackathon requirements
 
-| Requirement | How this repo satisfies it |
+| Requirement | How this repo addresses it |
 |-------------|----------------------------|
 | **Arc** + **USDC** settlement | Payments and reputation on Arc; USDC via Circle. |
 | **Circle Nanopayments** | `backend/payments/` — `circle_client`, escrow, ledger. |
 | **x402** | `POST /api/run` can return **402** + quote when Circle is configured; the UI shows the quote and accepts **X-PAYMENT** (tx / transfer id) after you pay in the **Circle Developer Console** (`docs/SETUP_H1_H2.md`). |
 | **Per-action price ≤ $0.01** | Per-agent caps in orchestration; deposit default **$0.05**; micro-fees in pipeline. |
-| **≥ 50 on-chain transactions** in the demo | Design target **75+** across three scripted runs (PASS / PARTIAL / FAIL) — list hashes in `demo/tx-hashes.md` after you record. |
+| **≥ 50 on-chain transactions** in the demo | Designed for **75+** across three scripted runs (PASS / PARTIAL / FAIL). Transaction hashes from a recorded demo are not included in this repo. |
 | **Margin explanation** | `docs/MARGIN.md` (gas on L1 vs Arc for sub-cent unit economics). |
 | **Gemini + function calling** | Editorial and workers use **Gemini 2.5** with tools that settle pay + reputation. |
-| **Circle product feedback (required)** | `docs/CIRCLE_FEEDBACK.md` — paste or adapt into the lablab submission form. |
+| **Circle product feedback** | `docs/CIRCLE_FEEDBACK.md` |
 
-**Track alignment (pick one in the form):** *Usage-based compute billing* (per-call / per-agent), *Agent-to-agent payment loop*, *Per-API monetization* (x402 on `/run`).
+**Tracks:** *Usage-based compute billing* (per-call / per-agent), *Agent-to-agent payment loop*, *Per-API monetization* (x402 on `/run`).
 
 ---
 
 ## Quick start
 
 ```bash
-git clone <your-repo-url>
-cd "Agentic Economy on Arc"   # or your local clone folder name
+git clone https://github.com/QuantumByte-01/agentic-economy-on-arc.git
+cd agentic-economy-on-arc
 
 cp .env.example .env
 # Fill .env (Gemini, optional Circle) — see docs/SETUP_H1_H2.md
@@ -103,29 +103,15 @@ frontend/
   package.json
   vite.config.js
 
-demo/
-  tx-hashes.md            Fill for judges after recording (Arc explorer links)
-
 docs/
-  MARGIN.md
+  MARGIN.md               Unit economics: L1 gas vs Arc for sub-cent payments
   CIRCLE_FEEDBACK.md
-  SETUP_H1_H2.md
-  SUBMISSION.md
-  DEMO_SCRIPT.md
+  SETUP_H1_H2.md          Circle + Arc setup
+  DEMO_SCRIPT.md          Three scripted demo runs (PASS / PARTIAL / FAIL)
 
 .env.example
 LICENSE                   MIT
 ```
-
----
-
-## Video & lablab submission
-
-- **Video:** show a **USDC** flow in the **Circle Developer Console** and the same tx on the **Arc block explorer** (per hackathon rules).  
-- **Application URL:** your deployed front end + API, or a short note that judges run locally.  
-- **`demo/tx-hashes.md`:** drop real `https://explorer.arc-testnet.network/tx/...` links and counts.  
-
-Internal copy drafts: `docs/SUBMISSION.md`, `docs/DEMO_SCRIPT.md`.
 
 ---
 
