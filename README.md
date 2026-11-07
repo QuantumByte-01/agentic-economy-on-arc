@@ -1,8 +1,8 @@
-# ArcResearch — Merit-Priced Agent Labor on Arc
+# ArcResearch: Merit-Priced Agent Labor on Arc
 
 **Agentic Economy on Arc** (lablab.ai) · April 2026  
 
-ArcResearch is a multi-agent research pipeline: **eleven Gemini “worker” agents** (Scout ×3, Analysis ×6, Synthesis ×2) plus **one Editorial** agent (Gemini Pro) that pays each worker a **different USDC amount** (full / half / zero) and updates **ERC-8004** reputation — designed for **Circle Nanopayments** and **Arc** testnet, with an **x402** paywall on `POST /run`.
+ArcResearch is a multi-agent research pipeline: **eleven Gemini “worker” agents** (Scout ×3, Analysis ×6, Synthesis ×2) plus **one Editorial** agent (Gemini Pro) that pays each worker a **different USDC amount** (full / half / zero) and updates **ERC-8004** reputation. It is designed for **Circle Nanopayments** and **Arc** testnet, with an **x402** paywall on `POST /run`.
 
 ---
 
@@ -11,7 +11,7 @@ ArcResearch is a multi-agent research pipeline: **eleven Gemini “worker” age
 | Requirement | How this repo addresses it |
 |-------------|----------------------------|
 | **Arc** + **USDC** settlement | Payments and reputation on Arc; USDC via Circle. |
-| **Circle Nanopayments** | `backend/payments/` — `circle_client`, escrow, ledger. |
+| **Circle Nanopayments** | `backend/payments/`: `circle_client`, escrow, ledger. |
 | **x402** | `POST /api/run` can return **402** + quote when Circle is configured; the UI shows the quote and accepts **X-PAYMENT** (tx / transfer id) after you pay in the **Circle Developer Console** (`docs/SETUP_H1_H2.md`). |
 | **Per-action price ≤ $0.01** | Per-agent caps in orchestration; deposit default **$0.05**; micro-fees in pipeline. |
 | **≥ 50 on-chain transactions** in the demo | Designed for **75+** across three scripted runs (PASS / PARTIAL / FAIL). Transaction hashes from a recorded demo are not included in this repo. |
@@ -117,4 +117,4 @@ LICENSE                   MIT
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+MIT. See [LICENSE](LICENSE).
